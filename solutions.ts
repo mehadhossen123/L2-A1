@@ -104,12 +104,9 @@ const student=new Student("Alice",20,"A")
 type Arr1=Array<number>
 type Arr2=Array<number>
 const getIntersection=(arr1:Arr1,arr2:Arr2)=>{
-  let newArr:number[]=[]
-  for(let i=1;i<=arr1.length;i++){
-    for(let j=i;j<=arr2.length;){
-      console.log(i,j)
-    }
-  }
+  const sameArr=arr1.filter((value)=>arr2.includes(value))
+  return sameArr;
 
 }
-// const result7 = getIntersection([1, 2, 3, 4, 5], [3, 4, 5, 6, 7]);
+const result7 = getIntersection([1, 2, 3, 4, 5], [3, 4, 5, 6, 7]);
+console.log(result7)
