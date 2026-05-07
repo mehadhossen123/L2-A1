@@ -12,7 +12,7 @@ const filterEvenNumbers = (arr: filterEven) => {
   return newArray;
 };
 const result1 = filterEvenNumbers([12, 3, 4, 34, 7, 89]);
-// console.log(result1);
+ console.log(result1);
 
 // problem ----> 2
 
@@ -21,7 +21,7 @@ const reverseString = (str: string) => {
   return newStr;
 };
 const result2 = reverseString("typescript");
-// console.log(result2)
+console.log(result2)
 
 // problem->>>>>> 3
 type StringNumber = string | number;
@@ -33,7 +33,7 @@ const StringOrNumber = (value: StringNumber) => {
   }
 };
 const result3 = StringOrNumber("Mehad");
-// console.log(result3)
+ console.log(result3)
 
 // problem --->>>> 4
 
@@ -46,7 +46,7 @@ const getProperty=<T>(value:T,key:keyof T)=>{
 }
 
 const result4=getProperty(user,"id")
-// console.log(result4)
+ console.log(result4)
 
 
 // problem ----> 5
@@ -69,7 +69,7 @@ const toggleReadStatus=(value:Book)=>{
   }
 }
 const result5=toggleReadStatus(myBook);
-// console.log(result5)
+ console.log(result5)
 
 
 
@@ -97,7 +97,7 @@ class Student extends Person {
 }
 
 const student=new Student("Alice",20,"A")
-// student.getDetails()
+ student.getDetails()
 
 
 // problem ---> 7 
